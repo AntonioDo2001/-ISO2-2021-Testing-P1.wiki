@@ -10,5 +10,5 @@ Posteriormente, tras tener realizadas las clases como los test, se hacen los inf
 
 
 ## INFORMES
-Aqui se muestran los niveles de cobertura, que aunque no hayn sido del 100%, han sido bastante altos
+Aqui se muestran los niveles de cobertura, que aunque no hayan sido del 100%, han sido bastante altos
 ### INFORME SURFIRE
