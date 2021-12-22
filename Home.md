@@ -17,3 +17,5 @@ Aqui se muestran los niveles de cobertura, que aunque no hayan sido del 100%, ha
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/surfire3.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/surfire4.png)
 
+### INFORME JACOCO
+ejercicio1.java
