@@ -13,3 +13,7 @@ Posteriormente, tras tener realizadas las clases como los test, se hacen los inf
 Aqui se muestran los niveles de cobertura, que aunque no hayan sido del 100%, han sido bastante altos
 ### INFORME SURFIRE
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/surfire1.png)
+![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/surfire2.png)
+![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/surfire3.png)
+![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/surfire4.png)
+
