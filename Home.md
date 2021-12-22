@@ -9,6 +9,6 @@ Tras esto, se crea un archivo Maven, el cuál nosotros le llamamos ejercicio1. L
 Posteriormente, tras tener realizadas las clases como los test, se hacen los informes del Jaccoco y del surfire en el index.html, en la carpeta target/site
 
 
-##INFORMES
+## INFORMES
 Aqui se muestran los niveles de cobertura, que aunque no hayn sido del 100%, han sido bastante altos
-###INFORME SURFIRE
+### INFORME SURFIRE
