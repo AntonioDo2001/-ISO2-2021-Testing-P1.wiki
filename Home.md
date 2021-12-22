@@ -19,3 +19,6 @@ Aqui se muestran los niveles de cobertura, que aunque no hayan sido del 100%, ha
 
 ### INFORME JACOCO
 ejercicio1.java
+![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/Ejercicio1Codigo1.png)
+![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/Ejercicio1Codigo2.png)
+![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/Ejercicio1Codigo3.png)
