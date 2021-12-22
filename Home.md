@@ -20,12 +20,12 @@ Aqui se muestran los niveles de cobertura, que aunque no hayan sido del 100%, ha
 ### INFORME JACOCO
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoGlobal.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoSeparado.png)
-*EJERCICIO1.JAVA*
+**ejercicio1.java**
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/Ejercicio1Codigo1.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/Ejercicio1Codigo2.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/Ejercicio1Codigo3.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoEjercicio1.png)
-**PERSONA.JAVA**
+**persona.java**
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/PersonaCodigo.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoPersona.png)
 **CLIMA.JAVA**
