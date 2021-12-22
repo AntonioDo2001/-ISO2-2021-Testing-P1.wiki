@@ -28,9 +28,9 @@ Aqui se muestran los niveles de cobertura, que aunque no hayan sido del 100%, ha
 **persona.java**
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/PersonaCodigo.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoPersona.png)
-**CLIMA.JAVA**
+**clima.java**
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/ClimaCodigo.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoClima.png)
-**ESPACIO.JAVA**
+**espacio.java**
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/EspacioCodigo.png)
 ![alt text](https://github.com/AntonioDo2001/-ISO2-2021-Testing-P1/blob/main/capturas/JacocoEspacio.png)
